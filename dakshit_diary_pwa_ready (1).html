@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#8b2cff">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<title>Dakshit self confidence dairy — Dont dare to open</title>
+<style>
+:root{--bg:#090610;--panel:#150d22;--panel2:#211132;--purple:#a855f7;--bright:#d8a5ff;--pink:#ec4899;--gold:#facc15;--text:#f7efff;--muted:#c7b5d8;--line:#63318b;--green:#4ade80}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#32104f 0,#12091d 45%,#07050c 100%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.5}
+header{padding:28px 16px 20px;text-align:center;border-bottom:1px solid #542477;background:linear-gradient(135deg,#170827dd,#30104bdd)}
+h1{margin:0;font-size:clamp(1.7rem,6vw,2.8rem);line-height:1.12;letter-spacing:.02em}.subtitle{color:var(--gold);font-weight:700;margin:10px 0 0}.tagline{color:var(--muted);font-size:.9rem;margin-top:6px}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;padding:10px;background:#0d0715ed;border-bottom:1px solid var(--line)}
+nav button{white-space:nowrap;border:1px solid #62348a;background:#1a1027;color:var(--text);padding:9px 13px;border-radius:999px;font-weight:650}
+nav button.active,button.primary{background:linear-gradient(120deg,#7e22ce,#c026d3);border-color:#d8a5ff;color:white}
+main{max-width:1000px;margin:auto;padding:16px}.section{display:none}.section.active{display:block}
+.card{background:linear-gradient(145deg,#1b1029,#100b18);border:1px solid var(--line);border-radius:18px;padding:17px;margin:0 0 15px;box-shadow:0 8px 28px #0005}
+h2{margin:0 0 12px;color:var(--bright);font-size:1.35rem}h3{color:#e8c8ff;margin:12px 0 7px}
+p{margin:7px 0}.muted{color:var(--muted)}.gold{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.rule{padding:10px 0;border-bottom:1px solid #382348}.rule:last-child{border:0}
+.number{color:var(--gold);font-weight:800;margin-right:7px}
+.concept{border:1px solid #4b2867;border-radius:12px;padding:12px;background:#1a1026}
+label{display:block;font-weight:650;margin:12px 0 5px;color:#ead8fa}
+input,textarea,select{width:100%;padding:11px 12px;border:1px solid #75419a;border-radius:10px;background:#0d0815;color:var(--text);font:inherit}
+textarea{min-height:90px;resize:vertical}input[type=checkbox]{width:auto;accent-color:#c084fc;transform:scale(1.15);margin-right:9px}
+.checkrow{padding:9px 4px;border-bottom:1px solid #39234b}
+button{cursor:pointer;border:1px solid #74439a;border-radius:10px;padding:10px 14px;background:#251437;color:var(--text);font:inherit;font-weight:650}
+button:hover{filter:brightness(1.15)}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.small{font-size:.85rem}.status{color:var(--green);min-height:1.4em}.history-item{border:1px solid #53306f;border-radius:12px;padding:12px;margin:10px 0;background:#160e21}
+.stars{font-size:1.25rem;color:var(--gold);letter-spacing:3px}
+footer{text-align:center;color:var(--muted);padding:25px 12px}
+.danger{border-color:#9b3c6a;background:#311426}
+.task-entry{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid #53306f;border-radius:12px;background:#160e21;margin:9px 0}
+.task-entry input[type=checkbox]{width:auto;margin-top:5px}.task-copy{flex:1;min-width:0}
+.task-topic{font-size:1.08rem;font-weight:800;color:#e7c5ff}.task-context{font-size:.9rem;color:var(--muted);white-space:pre-wrap}
+.plus-btn{width:44px;height:44px;border-radius:50%;font-size:1.6rem;padding:0;background:linear-gradient(135deg,#7e22ce,#c026d3)}
+.modal-backdrop{display:none;position:fixed;inset:0;z-index:20;background:#05020bdc;align-items:center;justify-content:center;padding:18px}
+.modal-backdrop.open{display:flex}.modal{width:min(100%,480px);background:#180d25;border:1px solid #a855f7;border-radius:18px;padding:20px}
+.schedule-row{display:grid;grid-template-columns:minmax(90px,.8fr) minmax(0,2fr) auto auto;gap:7px;align-items:center;margin:9px 0}
+.schedule-row input{min-width:0}.schedule-row .remove{padding:8px}
+.quote{font-size:1.2rem;text-align:center;color:#e9c8ff;font-weight:750;padding:12px}
+.entry{border:1px solid #53306f;border-radius:12px;padding:12px;margin:10px 0;background:#160e21}.entry h3{margin-top:0}.entry small{color:var(--muted)}.pill{display:inline-block;border:1px solid #74439a;border-radius:30px;padding:3px 9px;font-size:.78rem;margin:3px}.done{color:var(--green)}
+@media(min-width:700px){main{padding:24px}.card{padding:22px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>👑 Dakshit self confidence dairy</h1>
+  <div class="subtitle">“Dont dare to open”</div>
+  <div class="tagline">PROJECT NEXT LEVEL · Stronger Mind. Higher Aura. Better You.</div>
+</header>
+<nav aria-label="Sections">
+  <button class="active" data-tab="home">Home</button>
+  <button data-tab="rules">Rule Booklet</button>
+  <button data-tab="today">Today's Goal</button>
+  <button data-tab="history">Goal History</button>
+  <button data-tab="progress">Progress</button>
+  <button data-tab="notes">Notes</button>
+  <button data-tab="events">Events Calendar</button>
+  <button data-tab="habits">Habits</button>
+  <button data-tab="growth">Growth Centre</button>
+  <button data-tab="backup">Backup & Settings</button>
+</nav>
+<main>
+<section id="home" class="section active">
+  <div class="card">
+    <h2>Welcome to Project Next Level</h2>
+    <p>This is your private self-development diary on this device. Use it to practise confidence, self-respect, emotional control and the other skills you choose to build.</p>
+    <div class="quote">“Strong character. Calm mind. Clear communication. Self-respect.”</div>
+    <p class="muted small">Your entries are saved in this browser on this device. Export a backup regularly so you can keep a copy.</p>
+  </div>
+  <div class="grid">
+    <div class="card"><h2>📅 Today</h2><div id="homeDate" class="gold"></div><p class="muted small">Your daily goal and checklist are ready.</p><button class="primary" onclick="showTab('today')">Open today's goal</button></div>
+    <div class="card"><h2>📚 Goal history</h2><p><strong id="historyCount">0</strong> saved day(s)</p><button onclick="showTab('history')">View saved goals</button></div>
+    <div class="card"><h2>🛡️ Your reminder</h2><p>Be kind, but don't let people use your kindness. You can be confident without being arrogant.</p></div>
+  </div>
+</section>
+
+<section id="rules" class="section">
+  <div class="card">
+    <h2>👑 10 Core Rules</h2>
+    <div class="rule"><span class="number">01.</span><b>Know your worth</b> — Don't beg for attention.</div>
+    <div class="rule"><span class="number">02.</span><b>Stay calm</b> — Don't react in anger.</div>
+    <div class="rule"><span class="number">03.</span><b>Speak with respect</b> — Be kind but firm.</div>
+    <div class="rule"><span class="number">04.</span><b>Control your ego</b> — Confidence, not arrogance.</div>
+    <div class="rule"><span class="number">05.</span><b>Take responsibility</b> — Own your actions.</div>
+    <div class="rule"><span class="number">06.</span><b>Keep going</b> — Learn from setbacks.</div>
+    <div class="rule"><span class="number">07.</span><b>Learn always</b> — Knowledge is power.</div>
+    <div class="rule"><span class="number">08.</span><b>Set boundaries</b> — Protect your peace and safety.</div>
+    <div class="rule"><span class="number">09.</span><b>Be consistent</b> — Small steps create change.</div>
+    <div class="rule"><span class="number">10.</span><b>Believe in yourself</b> — You are enough.</div>
+  </div>
+  <div class="card">
+    <h2>🧠 10 Key Development Areas</h2>
+    <div class="grid">
+      <div class="concept">👑 <b>Self-respect</b><br><span class="muted small">Value yourself and set healthy boundaries.</span></div>
+      <div class="concept">⚡ <b>Confidence</b><br><span class="muted small">Trust that you can learn and handle challenges.</span></div>
+      <div class="concept">🧠 <b>Emotional control</b><br><span class="muted small">Notice feelings and choose a thoughtful response.</span></div>
+      <div class="concept">⚖️ <b>Ego control</b><br><span class="muted small">Accept mistakes; confidence doesn't require superiority.</span></div>
+      <div class="concept">💎 <b>Aura & personality</b><br><span class="muted small">Build a respectful, genuine presence.</span></div>
+      <div class="concept">🎯 <b>Discipline</b><br><span class="muted small">Keep small promises to yourself.</span></div>
+      <div class="concept">💬 <b>Communication</b><br><span class="muted small">Listen, think and express yourself clearly.</span></div>
+      <div class="concept">🤝 <b>Leadership</b><br><span class="muted small">Take responsibility and lead by example.</span></div>
+      <div class="concept">👥 <b>Social intelligence</b><br><span class="muted small">Notice context and respect other people's boundaries.</span></div>
+      <div class="concept">⛰️ <b>Mental toughness</b><br><span class="muted small">Recover, learn and ask for help when needed.</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>🧊 Quick Tips</h2>
+    <p>✓ Think before you speak.</p><p>✓ Don't compare yourself with others.</p><p>✓ Focus on progress, not perfection.</p><p>✓ Be kind, but don't let people use you.</p><p>✓ Asking for help is a strength.</p>
+  </div>
+  <div class="card">
+    <h2>🛑 The STOP Method</h2>
+    <p><b class="gold">S — Stop:</b> Don't react immediately.</p>
+    <p><b class="gold">T — Take a breath:</b> Give yourself a moment.</p>
+    <p><b class="gold">O — Observe:</b> Understand what happened and how you feel.</p>
+    <p><b class="gold">P — Proceed:</b> Choose a safe, respectful response.</p>
+  </div>
+</section>
+
+<section id="today" class="section">
+  <div class="card">
+    <h2>🎯 Today's Goal & To-Do List</h2>
+    <p class="gold" id="todayDate"></p>
+    <p class="muted small">Add homework, study, chores, breaks, playing time and anything else you need to do today.</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px"><h3>Today's tasks</h3><button class="plus-btn" id="addTask">+</button></div>
+    <div id="todayTaskList"></div><p id="taskEmpty" class="muted small">No tasks yet. Tap + to add your first point.</p>
+    <h3>🕒 Today's Timetable</h3><p class="muted small">Add a time and activity, then tick it when complete.</p>
+    <button id="addSchedule" class="primary">＋ Add timetable item</button><div id="scheduleList"></div>
+    <label for="todayNotes">Extra notes</label><textarea id="todayNotes" placeholder="Anything else to remember today..."></textarea>
+    <div class="actions"><button class="primary" id="saveGoal">Save today's plan</button><button class="primary" id="completeDay">Complete day & save to history</button><button id="clearToday" class="danger">Clear today's plan</button></div>
+    <p id="todayStatus" class="status small"></p>
+    <p class="muted small">Completing the day saves tasks and timetable to Goal History, then clears today's form. An unfinished plan is automatically archived when a new date begins.</p>
+  </div>
+</section>
+
+<section id="history" class="section">
+  <div class="card">
+    <h2>📚 Goal History</h2>
+    <p class="muted">Your saved goals are listed by date. Completing a day stores its goal, checklist and notes here.</p>
+    <div id="historyList"></div>
+    <div class="actions"><button id="exportHistory">Export history backup</button></div>
+  </div>
+</section>
+
+<section id="progress" class="section">
+  <div class="card">
+    <h2>📊 Progress & Reflection</h2>
+    <p class="muted">Give yourself a star rating for effort. This is a reflection tool, not a judgement.</p>
+    <div id="ratings"></div>
+  </div>
+  <div class="card">
+    <h2>✍️ Reflection Journal</h2>
+    <label for="wentWell">What went well today?</label><textarea id="wentWell" placeholder="Write here..."></textarea>
+    <label for="improve">What can I improve?</label><textarea id="improve" placeholder="Write here..."></textarea>
+    <label for="learned">What did I learn?</label><textarea id="learned" placeholder="Write here..."></textarea>
+    <label for="tomorrow">Tomorrow's plan — one key focus</label><input id="tomorrow" placeholder="My focus for tomorrow...">
+    <button class="primary" id="saveReflection">Save reflection</button><p id="reflectionStatus" class="status small"></p>
+  </div>
+  <div class="card">
+    <h2>⭐ Remember</h2>
+    <p>✓ You are enough.</p><p>✓ Progress takes time.</p><p>✓ Stay calm, stay strong.</p><p>✓ You can choose your response.</p><p>✓ Respect yourself and others.</p>
+  </div>
+</section>
+
+<section id="notes" class="section">
+ <div class="card"><h2>📝 Notes</h2><label for="noteTitle">Note title</label><input id="noteTitle" maxlength="100" placeholder="Give this note a title"><label for="noteBody">Your note</label><textarea id="noteBody" placeholder="Write your thoughts, ideas or reminders..."></textarea><button class="primary" id="saveNote">＋ Save note</button><p id="noteStatus" class="status small"></p></div>
+ <div class="card"><h2>📚 Saved Notes</h2><div id="notesList"></div></div><div class="card"><h2>🗂️ Notes History</h2><p class="muted small">Deleted notes are kept here until you permanently remove them.</p><div id="notesHistory"></div></div>
+</section>
+<section id="events" class="section">
+ <div class="card"><h2>🗓️ Events Calendar</h2><p class="muted small">Add birthdays, exams, family events and reminders. Choose Every year for repeating events or Once for this year only. One-time events move to history after their date.</p>
+ <label for="eventName">Event name</label><input id="eventName" maxlength="100" placeholder="Example: My birthday"><label for="eventDate">Event date</label><input id="eventDate" type="date"><label for="eventDesc">Description</label><textarea id="eventDesc" placeholder="Details or preparation needed..."></textarea><label for="eventRepeat">Repeat</label><select id="eventRepeat"><option value="once">Once — this year only</option><option value="yearly">Every year — repeats annually</option></select><button class="primary" id="saveEvent">＋ Add event</button><p id="eventStatus" class="status small"></p></div>
+ <div class="card"><h2>🎉 Upcoming Events</h2><div id="eventsList"></div></div><div class="card"><h2>📜 Past Event History</h2><div id="eventsHistory"></div></div>
+</section>
+<section id="habits" class="section"><div class="card"><h2>🔥 Habit Tracker</h2><p class="muted small">Build healthy habits steadily. Progress is about consistency, not perfection.</p><label for="habitName">New habit</label><input id="habitName" maxlength="80" placeholder="Example: Read for 15 minutes"><button class="primary" id="addHabit">＋ Add habit</button><div id="habitsList"></div></div></section>
+<section id="growth" class="section">
+ <div class="card"><h2>🏆 Achievement Room</h2><label for="achievementName">Achievement</label><input id="achievementName" placeholder="Something you are proud of"><label for="achievementDetail">What did you do?</label><textarea id="achievementDetail"></textarea><button class="primary" id="addAchievement">＋ Save achievement</button><div id="achievementsList"></div></div>
+ <div class="card"><h2>🚀 Challenge Centre</h2><p class="muted small">Choose realistic, safe challenges. You can pause or change a challenge whenever needed.</p><label for="challengeName">Challenge name</label><input id="challengeName" placeholder="Example: 7-day tidy desk challenge"><label for="challengeDays">Duration (days)</label><input id="challengeDays" type="number" min="1" max="90" value="7"><button class="primary" id="addChallenge">＋ Start challenge</button><div id="challengesList"></div></div>
+ <div class="card"><h2>📖 Study & Reading Tracker</h2><label for="trackType">Type</label><select id="trackType"><option>Study</option><option>Reading</option></select><label for="trackTitle">Subject / book</label><input id="trackTitle" placeholder="What did you work on?"><label for="trackMinutes">Minutes</label><input id="trackMinutes" type="number" min="1" max="1440" placeholder="30"><button class="primary" id="addTrack">＋ Log session</button><div id="trackingList"></div></div>
+ <div class="card"><h2>📜 My Personal Rules</h2><label for="personalRule">Add a rule you want to follow</label><input id="personalRule" placeholder="Example: Speak respectfully, even when upset"><button class="primary" id="addPersonalRule">＋ Add rule</button><div id="personalRulesList"></div></div>
+ <div class="card"><h2>💰 Simple Expense Tracker</h2><label for="expenseTitle">Expense name</label><input id="expenseTitle" placeholder="Example: Notebook"><label for="expenseAmount">Amount (₹)</label><input id="expenseAmount" type="number" min="0" step="0.01" placeholder="Amount"><button class="primary" id="addExpense">＋ Add expense</button><p id="expenseTotal" class="gold"></p><div id="expensesList"></div></div>
+ <div class="card"><h2>🧭 Quick Reset</h2><p>Pause. Take a slow breath. Choose one small, safe next step. You do not need to prove your worth to anyone.</p></div>
+ <div class="card"><h2>💡 Weekly Report</h2><p id="weeklyReport" class="muted">Your activity summary will appear here.</p><button id="refreshReport">Refresh report</button></div>
+ <div class="card"><h2>🎯 Focus Mode</h2><p>Choose one small task, work without distractions for a manageable period, then take a break.</p><label for="focusTask">Focus task</label><input id="focusTask" placeholder="What will you focus on?"><label for="focusMinutes">Minutes</label><input id="focusMinutes" type="number" min="5" max="90" value="25"><button class="primary" id="startFocus">Start focus timer</button><p id="focusStatus" class="gold"></p></div>
+</section>
+<section id="backup" class="section">
+  <div class="card">
+    <h2>💾 Backup & Restore</h2>
+    <p>Your diary is saved in this browser's local storage. A backup file lets you move your entries or restore them if browser data is cleared.</p>
+    <div class="actions">
+      <button class="primary" id="downloadBackup">Download full backup (JSON)</button>
+      <button id="chooseRestore">Restore from backup</button>
+      <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+    </div>
+    <p id="backupStatus" class="status small" aria-live="polite"></p>
+    <div class="card"><h3>🔔 Notification Settings</h3><p class="small">Allow notifications, then keep the diary open for reminders. The daily 8:00 PM check tells you whether today's tasks are done or still left. Event reminders are checked 24 hours before the event.</p><button class="primary" id="enableNotifications">Enable notifications</button><p id="notificationStatus" class="status small"></p><label><input type="checkbox" id="dailyReminder" checked> Daily 8:00 PM goal summary</label><label><input type="checkbox" id="eventReminder" checked> Event reminder 24 hours before</label><p class="muted small">Important: Android/Chrome may pause a normal webpage in the background. These reminders are reliable while the diary is open; guaranteed alerts while it is fully closed need a hosted push-notification service.</p></div>
+    <div class="card danger">
+      <h3>Important</h3>
+      <p class="small">Don't clear browser storage or uninstall/clear app data without first downloading a backup. The backup contains your goals and reflections, so keep it somewhere private.</p>
+    </div>
+  </div>
+</section>
+</main>
+<div class="modal-backdrop" id="taskModal" role="dialog" aria-modal="true">
+<div class="modal"><h2>＋ Add a new point</h2>
+<label for="newTaskTopic">Topic</label><input id="newTaskTopic" maxlength="90" placeholder="Example: Maths homework">
+<label for="newTaskContext">Context</label><textarea id="newTaskContext" maxlength="500" placeholder="Example: Complete exercise 4, questions 1–5"></textarea>
+<div class="actions"><button class="primary" id="enterTask">Enter</button><button id="cancelTask">Cancel</button></div><p id="taskModalError" class="small"></p></div></div>
+<footer>“You are stronger than you think.” · Project Next Level</footer>
+<script>
+const KEY='dakshitConfidenceDiary_v1';
+const defaultData=()=>({today:{date:todayISO(),title:'',details:'',notes:'',tasks:{},items:[],schedule:[],saved:false},history:[],ratings:{},reflections:{},notes:[],notesHistory:[],events:[],eventsHistory:[],habits:[],habitChecks:{},achievements:[],challenges:[],tracking:[],personalRules:[],expenses:[],settings:{dailyReminder:true,eventReminder:true}});
+function todayISO(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function prettyDate(s){if(!s)return '';const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'})}
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||'{}');return {...defaultData(),...x,settings:{...defaultData().settings,...(x.settings||{})},notes:x.notes||[],notesHistory:x.notesHistory||[],events:x.events||[],eventsHistory:x.eventsHistory||[],habits:x.habits||[],habitChecks:x.habitChecks||{},achievements:x.achievements||[],challenges:x.challenges||[],tracking:x.tracking||[],personalRules:x.personalRules||[],expenses:x.expenses||[]}}catch(e){return defaultData()}}
+let data=load();
+if(!data.events.length&&!localStorage.getItem(KEY)){data.events=[{id:'annual-new-year',name:'New Year',date:`${new Date().getFullYear()}-01-01`,description:'A fresh start and yearly reflection.',repeat:'yearly',remindedFor:''},{id:'annual-republic-day',name:'Republic Day (India)',date:`${new Date().getFullYear()}-01-26`,description:'India’s Republic Day.',repeat:'yearly',remindedFor:''},{id:'annual-independence-day',name:'Independence Day (India)',date:`${new Date().getFullYear()}-08-15`,description:'India’s Independence Day.',repeat:'yearly',remindedFor:''},{id:'annual-christmas',name:'Christmas',date:`${new Date().getFullYear()}-12-25`,description:'Christmas Day.',repeat:'yearly',remindedFor:''}]}
+function persist(){localStorage.setItem(KEY,JSON.stringify(data));updateCounts()}
+function archiveToday(reason){const t=data.today;if(!t)return;if((t.title||t.details||t.notes||(t.items||[]).length||(t.schedule||[]).length)&&!data.history.some(x=>x.date===t.date)){data.history.unshift({...t,completedAt:new Date().toISOString(),archiveReason:reason});}data.today={date:todayISO(),title:'',details:'',notes:'',tasks:{},items:[],schedule:[],saved:false};persist()}
+function checkDate(){if(data.today?.date!==todayISO()){archiveToday('Automatically archived when the date changed');} }
+function showTab(id){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));if(id==='history')renderHistory();if(id==='today')renderToday();if(id==='notes')renderNotes();if(id==='events')renderEvents();if(id==='habits')renderHabits();if(id==='growth'){renderGrowth();renderWeekly()}window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+function updateCounts(){document.getElementById('historyCount').textContent=data.history.length}
+function renderToday(){checkDate();document.getElementById('todayDate').textContent=prettyDate(data.today.date);document.getElementById('todayNotes').value=data.today.notes||'';data.today.items=data.today.items||[];data.today.schedule=data.today.schedule||[];renderTaskItems();renderSchedule()}
+function readToday(){data.today.notes=document.getElementById('todayNotes').value}
+function renderTaskItems(){const items=data.today.items||[],list=document.getElementById('todayTaskList');document.getElementById('taskEmpty').style.display=items.length?'none':'block';list.innerHTML=items.map((t,i)=>`<div class="task-entry"><input type="checkbox" ${t.done?'checked':''} onchange="toggleTask(${i},this.checked)"><div class="task-copy"><div class="task-topic">${escapeHTML(t.topic)}</div>${t.context?`<div class="task-context">${escapeHTML(t.context)}</div>`:''}</div><button class="danger" onclick="removeTask(${i})">×</button></div>`).join('')}
+window.toggleTask=(i,v)=>{data.today.items[i].done=v;persist()};
+window.removeTask=i=>{data.today.items.splice(i,1);persist();renderTaskItems()};
+function renderSchedule(){const rows=data.today.schedule||[];document.getElementById('scheduleList').innerHTML=rows.length?rows.map((r,i)=>`<div class="schedule-row"><input type="time" value="${escapeHTML(r.time||'')}" onchange="updateSchedule(${i},'time',this.value)"><input placeholder="Activity (study, play...)" value="${escapeHTML(r.activity||'')}" onchange="updateSchedule(${i},'activity',this.value)"><label class="small"><input type="checkbox" ${r.done?'checked':''} onchange="toggleSchedule(${i},this.checked)">Done</label><button class="danger" onclick="removeSchedule(${i})">×</button></div>`).join(''):'<p class="muted small">No timetable items yet.</p>'}
+window.updateSchedule=(i,k,v)=>{data.today.schedule[i][k]=v;persist()};
+window.toggleSchedule=(i,v)=>{data.today.schedule[i].done=v;persist()};
+window.removeSchedule=i=>{data.today.schedule.splice(i,1);persist();renderSchedule()};
+function renderHistory(){const el=document.getElementById('historyList');if(!data.history.length){el.innerHTML='<p class="muted">No completed goals yet. Your saved days will appear here.</p>';return}el.innerHTML=data.history.map((h,i)=>`<article class="history-item"><b class="gold">${escapeHTML(prettyDate(h.date))}</b>${(h.items||[]).length?`<h3>Tasks</h3>${h.items.map(t=>`<p>${t.done?'✅':'⬜'} <b>${escapeHTML(t.topic)}</b>${t.context?`<br><span class="muted">${escapeHTML(t.context)}</span>`:''}</p>`).join('')}`:''}${(h.schedule||[]).length?`<h3>Timetable</h3>${h.schedule.map(r=>`<p>${r.done?'✅':'⬜'} <b>${escapeHTML(r.time||'')}</b> — ${escapeHTML(r.activity||'')}</p>`).join('')}`:''}${h.notes?`<p><b>Notes:</b> ${escapeHTML(h.notes)}</p>`:''}<p class="muted small">${escapeHTML(h.archiveReason||'Day completed')}</p><button onclick="deleteHistory(${i})" class="danger small">Delete this entry</button></article>`).join('')}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+window.deleteHistory=i=>{if(confirm('Delete this history entry?')){data.history.splice(i,1);persist();renderHistory()}}
+document.getElementById('saveGoal').onclick=()=>{readToday();data.today.saved=true;persist();document.getElementById('todayStatus').textContent='Today’s plan saved on this device.'}
+document.getElementById('completeDay').onclick=()=>{readToday();const t=data.today;if(!(t.items||[]).length&&!(t.schedule||[]).length&&!t.notes){if(!confirm('Your plan is empty. Save this day anyway?'))return}if(!data.history.some(x=>x.date===t.date))data.history.unshift({...t,completedAt:new Date().toISOString(),archiveReason:'Completed by you'});data.today={date:todayISO(),title:'',details:'',notes:'',tasks:{},items:[],schedule:[],saved:false};persist();renderToday();document.getElementById('todayStatus').textContent='Day completed. Your tasks and timetable are saved in Goal History.'}
+document.getElementById('clearToday').onclick=()=>{if(confirm('Clear all tasks and timetable items for today?')){data.today={date:todayISO(),title:'',details:'',notes:'',tasks:{},items:[],schedule:[],saved:false};persist();renderToday();document.getElementById('todayStatus').textContent='Today’s plan cleared.'}}
+document.getElementById('exportHistory').onclick=()=>downloadJSON({history:data.history},'dakshit-goal-history-backup.json');
+function downloadJSON(obj,name){const blob=new Blob([JSON.stringify(obj,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();URL.revokeObjectURL(url)}
+document.getElementById('downloadBackup').onclick=()=>{readToday();persist();downloadJSON({app:'Dakshit self confidence dairy',version:1,exportedAt:new Date().toISOString(),data},'dakshit-self-confidence-diary-backup.json');document.getElementById('backupStatus').textContent='Full backup downloaded.'}
+document.getElementById('chooseRestore').onclick=()=>document.getElementById('restoreFile').click();
+document.getElementById('restoreFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text());const incoming=obj.data||obj;if(!incoming||!Array.isArray(incoming.history)||!incoming.today)throw new Error('This file does not look like a diary backup.');if(!confirm('Restore this backup? It will replace the diary data currently saved in this browser.'))return;data={...defaultData(),...incoming,settings:{...defaultData().settings,...(incoming.settings||{})}};data.today.items=data.today.items||[];data.today.schedule=data.today.schedule||[];data.history=(data.history||[]).map(h=>({...h,items:h.items||[],schedule:h.schedule||[]}));checkDate();persist();renderToday();renderHistory();renderNotes();renderEvents();renderHabits();renderGrowth();document.getElementById('backupStatus').textContent='Backup restored successfully.'}catch(err){document.getElementById('backupStatus').textContent='Could not restore: '+err.message}e.target.value=''}
+const areas=['Self-respect','Confidence','Emotional control','Ego control','Aura & personality','Discipline','Communication','Leadership','Social intelligence','Mental toughness'];
+document.getElementById('ratings').innerHTML=areas.map(a=>`<div class="checkrow"><b>${a}</b><div class="stars" data-rating="${a}" role="group" aria-label="${a} rating">${[1,2,3,4,5].map(n=>`<button aria-label="${n} stars" data-value="${n}" style="border:0;background:none;padding:2px;color:#facc15;font-size:1.2rem">☆</button>`).join('')}</div></div>`).join('');
+function renderRatings(){document.querySelectorAll('[data-rating]').forEach(el=>{const v=data.ratings[el.dataset.rating]||0;el.querySelectorAll('button').forEach(b=>b.textContent=Number(b.dataset.value)<=v?'★':'☆')})}
+document.querySelectorAll('[data-rating]').forEach(el=>el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;data.ratings[el.dataset.rating]=Number(b.dataset.value);persist();renderRatings()}));
+document.getElementById('saveReflection').onclick=()=>{data.reflections[todayISO()]={wentWell:document.getElementById('wentWell').value,improve:document.getElementById('improve').value,learned:document.getElementById('learned').value,tomorrow:document.getElementById('tomorrow').value};persist();document.getElementById('reflectionStatus').textContent='Reflection saved.'}
+function renderReflection(){const r=data.reflections[todayISO()]||{};for(const [id,key] of [['wentWell','wentWell'],['improve','improve'],['learned','learned'],['tomorrow','tomorrow']])document.getElementById(id).value=r[key]||''}
+const taskModal=document.getElementById('taskModal');
+document.getElementById('addTask').onclick=()=>{document.getElementById('newTaskTopic').value='';document.getElementById('newTaskContext').value='';document.getElementById('taskModalError').textContent='';taskModal.classList.add('open')};
+function closeTaskModal(){taskModal.classList.remove('open')}
+document.getElementById('cancelTask').onclick=closeTaskModal;
+taskModal.addEventListener('click',e=>{if(e.target===taskModal)closeTaskModal()});
+document.getElementById('enterTask').onclick=()=>{const topic=document.getElementById('newTaskTopic').value.trim(),context=document.getElementById('newTaskContext').value.trim();if(!topic){document.getElementById('taskModalError').textContent='Please enter a topic.';return}data.today.items=data.today.items||[];data.today.items.push({topic,context,done:false});persist();renderTaskItems();closeTaskModal()};
+document.getElementById('addSchedule').onclick=()=>{data.today.schedule=data.today.schedule||[];data.today.schedule.push({time:'',activity:'',done:false});persist();renderSchedule()};
+
+// Notes and note archive
+function renderNotes(){document.getElementById('notesList').innerHTML=data.notes.length?data.notes.map((n,i)=>`<article class="entry"><h3>${escapeHTML(n.title)}</h3><p>${escapeHTML(n.body).replace(/\n/g,'<br>')}</p><small>${escapeHTML(n.date)}</small><div class="actions"><button onclick="editNote(${i})">Edit</button><button class="danger" onclick="archiveNote(${i})">Move to history</button></div></article>`).join(''):'<p class="muted">No notes saved yet.</p>';document.getElementById('notesHistory').innerHTML=data.notesHistory.length?data.notesHistory.map((n,i)=>`<article class="entry"><b>${escapeHTML(n.title)}</b><p>${escapeHTML(n.body)}</p><small>${escapeHTML(n.date||'')}</small><button class="danger" onclick="deleteNoteHistory(${i})">Delete permanently</button></article>`).join(''):'<p class="muted">No archived notes.</p>'}
+document.getElementById('saveNote').onclick=()=>{const title=document.getElementById('noteTitle').value.trim(),body=document.getElementById('noteBody').value.trim();if(!title||!body){document.getElementById('noteStatus').textContent='Add both a title and note.';return}data.notes.unshift({title,body,date:todayISO()});document.getElementById('noteTitle').value='';document.getElementById('noteBody').value='';persist();renderNotes();document.getElementById('noteStatus').textContent='Note saved.'};
+window.editNote=i=>{const n=data.notes[i],t=prompt('Edit note title',n.title);if(t===null)return;const b=prompt('Edit note text',n.body);if(b===null)return;n.title=t.trim()||n.title;n.body=b;persist();renderNotes()};window.archiveNote=i=>{data.notesHistory.unshift(data.notes.splice(i,1)[0]);persist();renderNotes()};window.deleteNoteHistory=i=>{if(confirm('Delete this archived note permanently?')){data.notesHistory.splice(i,1);persist();renderNotes()}};
+// Events: one-time events expire into history; annual events retain month/day and roll forward.
+function eventNextDate(ev){const now=new Date(),[y,m,d]=ev.date.split('-').map(Number);let dt=new Date(y,m-1,d,9,0,0);if(ev.repeat==='yearly'){dt=new Date(now.getFullYear(),m-1,d,9,0,0);if(dt<new Date(now.getFullYear(),now.getMonth(),now.getDate()))dt.setFullYear(dt.getFullYear()+1)}return dt}
+function cleanPastEvents(){const today=todayISO();const keep=[];for(const ev of data.events){if(ev.repeat==='once'&&ev.date<today)data.eventsHistory.unshift({...ev,archivedAt:today});else keep.push(ev)}data.events=keep}
+function renderEvents(){cleanPastEvents();const sorted=[...data.events].sort((a,b)=>eventNextDate(a)-eventNextDate(b));document.getElementById('eventsList').innerHTML=sorted.length?sorted.map(ev=>`<article class="entry"><h3>${escapeHTML(ev.name)}</h3><p>${escapeHTML(ev.description||'')}</p><span class="pill">${ev.repeat==='yearly'?'Every year':'Once only'}</span> <span class="pill">Next: ${eventNextDate(ev).toLocaleDateString()}</span><button class="danger" onclick="removeEvent('${ev.id}')">Remove</button></article>`).join(''):'<p class="muted">No upcoming events. Add a birthday or important date above.</p>';document.getElementById('eventsHistory').innerHTML=data.eventsHistory.length?data.eventsHistory.map(ev=>`<article class="entry"><b>${escapeHTML(ev.name)}</b><p>${escapeHTML(ev.date)} · One-time event completed</p></article>`).join(''):'<p class="muted">No past one-time events yet.</p>';persist()}
+document.getElementById('saveEvent').onclick=()=>{const name=document.getElementById('eventName').value.trim(),date=document.getElementById('eventDate').value;if(!name||!date){document.getElementById('eventStatus').textContent='Enter an event name and date.';return}if(date<todayISO()&&document.getElementById('eventRepeat').value==='once'){document.getElementById('eventStatus').textContent='Choose today or a future date for a one-time event.';return}data.events.push({id:String(Date.now())+Math.random().toString(16).slice(2),name,date,description:document.getElementById('eventDesc').value.trim(),repeat:document.getElementById('eventRepeat').value,remindedFor:''});persist();document.getElementById('eventName').value='';document.getElementById('eventDate').value='';document.getElementById('eventDesc').value='';renderEvents();document.getElementById('eventStatus').textContent='Event added.'};window.removeEvent=id=>{if(confirm('Remove this event?')){data.events=data.events.filter(e=>e.id!==id);persist();renderEvents()}};
+// Habit tracker
+function renderHabits(){const today=todayISO(),checks=data.habitChecks[today]||{};document.getElementById('habitsList').innerHTML=data.habits.length?data.habits.map((h,i)=>`<div class="checkrow"><label><input type="checkbox" ${checks[i]?'checked':''} onchange="habitTick(${i},this.checked)">${escapeHTML(h)}</label><button class="danger small" onclick="removeHabit(${i})">Remove</button></div>`).join(''):'<p class="muted">Add a habit to start tracking it.</p>'}
+document.getElementById('addHabit').onclick=()=>{const v=document.getElementById('habitName').value.trim();if(!v)return;data.habits.push(v);document.getElementById('habitName').value='';persist();renderHabits()};window.habitTick=(i,v)=>{data.habitChecks[todayISO()]=data.habitChecks[todayISO()]||{};data.habitChecks[todayISO()][i]=v;persist()};window.removeHabit=i=>{data.habits.splice(i,1);persist();renderHabits()};
+// Growth centre
+function renderGrowth(){document.getElementById('achievementsList').innerHTML=data.achievements.length?data.achievements.map(a=>`<article class="entry"><h3>🏅 ${escapeHTML(a.name)}</h3><p>${escapeHTML(a.detail)}</p><small>${a.date}</small></article>`).join(''):'<p class="muted">Your milestones will appear here.</p>';document.getElementById('challengesList').innerHTML=data.challenges.length?data.challenges.map((c,i)=>`<article class="entry"><b>${escapeHTML(c.name)}</b><p>${c.days}-day challenge · Started ${c.date} · <span class="pill">${c.done?'Completed':'In progress'}</span></p><button onclick="finishChallenge(${i})">${c.done?'Completed':'Mark complete'}</button></article>`).join(''):'<p class="muted">No active challenges.</p>';document.getElementById('personalRulesList').innerHTML=data.personalRules.map((r,i)=>`<p class="checkrow">${escapeHTML(r)} <button class="danger small" onclick="removePersonalRule(${i})">×</button></p>`).join('')||'<p class="muted">No personal rules added.</p>';document.getElementById('expensesList').innerHTML=data.expenses.map((e,i)=>`<p class="checkrow">${escapeHTML(e.title)} — ₹${Number(e.amount).toFixed(2)} <button class="danger small" onclick="removeExpense(${i})">×</button></p>`).join('')||'<p class="muted">No expenses recorded.</p>';document.getElementById('expenseTotal').textContent='Total recorded: ₹'+data.expenses.reduce((a,e)=>a+Number(e.amount||0),0).toFixed(2);document.getElementById('trackingList').innerHTML=data.tracking.slice(0,30).map(t=>`<p class="checkrow"><b>${escapeHTML(t.type)}:</b> ${escapeHTML(t.title)} — ${t.minutes} min <small>${t.date}</small></p>`).join('')||'<p class="muted">No sessions logged yet.</p>'}
+document.getElementById('addPersonalRule').onclick=()=>{const v=document.getElementById('personalRule').value.trim();if(!v)return;data.personalRules.push(v);document.getElementById('personalRule').value='';persist();renderGrowth()};window.removePersonalRule=i=>{data.personalRules.splice(i,1);persist();renderGrowth()};document.getElementById('addExpense').onclick=()=>{const title=document.getElementById('expenseTitle').value.trim(),amount=Number(document.getElementById('expenseAmount').value);if(!title||!Number.isFinite(amount)||amount<0)return;data.expenses.unshift({title,amount,date:todayISO()});document.getElementById('expenseTitle').value='';document.getElementById('expenseAmount').value='';persist();renderGrowth()};window.removeExpense=i=>{data.expenses.splice(i,1);persist();renderGrowth()};
+document.getElementById('addAchievement').onclick=()=>{const name=document.getElementById('achievementName').value.trim();if(!name)return;data.achievements.unshift({name,detail:document.getElementById('achievementDetail').value.trim(),date:todayISO()});document.getElementById('achievementName').value='';document.getElementById('achievementDetail').value='';persist();renderGrowth()};document.getElementById('addChallenge').onclick=()=>{const name=document.getElementById('challengeName').value.trim(),days=Math.max(1,Math.min(90,Number(document.getElementById('challengeDays').value)||7));if(!name)return;data.challenges.unshift({name,days,date:todayISO(),done:false});document.getElementById('challengeName').value='';persist();renderGrowth()};window.finishChallenge=i=>{data.challenges[i].done=true;persist();renderGrowth()};document.getElementById('addTrack').onclick=()=>{const title=document.getElementById('trackTitle').value.trim(),minutes=Math.max(1,Number(document.getElementById('trackMinutes').value)||0);if(!title||!minutes)return;data.tracking.unshift({type:document.getElementById('trackType').value,title,minutes,date:todayISO()});document.getElementById('trackTitle').value='';document.getElementById('trackMinutes').value='';persist();renderGrowth();renderWeekly()};
+function renderWeekly(){const cutoff=new Date();cutoff.setDate(cutoff.getDate()-6);const days=data.history.filter(h=>new Date(h.date+'T00:00:00')>=cutoff).length+(data.today.items.length?1:0);const mins=data.tracking.filter(t=>new Date(t.date+'T00:00:00')>=cutoff).reduce((a,t)=>a+t.minutes,0);const done=data.today.items.filter(t=>t.done).length;document.getElementById('weeklyReport').textContent=`Last 7 days: ${days} day(s) with saved goals, ${mins} study/reading minutes logged. Today: ${done} of ${data.today.items.length} tasks completed.`}document.getElementById('refreshReport').onclick=renderWeekly;
+let focusTimer=null;document.getElementById('startFocus').onclick=()=>{if(focusTimer)clearTimeout(focusTimer);const mins=Math.max(5,Math.min(90,Number(document.getElementById('focusMinutes').value)||25)),task=document.getElementById('focusTask').value.trim()||'your chosen task';document.getElementById('focusStatus').textContent=`Focus on: ${task} — ${mins} minutes. Keep this page open.`;focusTimer=setTimeout(()=>{document.getElementById('focusStatus').textContent='Focus session complete. Take a short break and stretch.';notifyUser('Focus session complete','Your focus session is finished. Take a short break.')},mins*60000)};
+// Notifications: browser permission + in-page scheduler. A normal webpage cannot guarantee alerts after Android closes/suspends it.
+function notifyUser(title,body){if('Notification'in window&&Notification.permission==='granted'){try{new Notification(title,{body,tag:title+todayISO()});return true}catch(e){return false}}return false}
+document.getElementById('enableNotifications').onclick=async()=>{if(!('Notification'in window)){document.getElementById('notificationStatus').textContent='This browser does not support notifications.';return}const p=await Notification.requestPermission();document.getElementById('notificationStatus').textContent=p==='granted'?'Notifications enabled. Keep the diary open for scheduled checks.':'Permission not granted. Enable notifications in Chrome site settings.';runReminderChecks()};
+for(const [id,key] of [['dailyReminder','dailyReminder'],['eventReminder','eventReminder']]){const el=document.getElementById(id);el.checked=data.settings[key]!==false;el.onchange=()=>{data.settings[key]=el.checked;persist()}}
+function runReminderChecks(){const now=new Date(),today=todayISO();if(data.settings.dailyReminder!==false&&now.getHours()>=20&&data.lastDailyReminder!==today){const tasks=data.today.items||[],sched=data.today.schedule||[],all=[...tasks.map(x=>({name:x.topic,done:x.done})),...sched.map(x=>({name:x.activity||'Timetable item',done:x.done}))];let msg;if(!all.length)msg='No tasks were added today. Open your diary and plan tomorrow.';else{const left=all.filter(x=>!x.done);msg=left.length?`${left.length} item(s) left: ${left.map(x=>x.name).join(', ')}`:`Everything on your list is done. Great work!`}if(notifyUser('8:00 PM goal check',msg)){data.lastDailyReminder=today;persist()}}
+ if(data.settings.eventReminder!==false){for(const ev of data.events){const dt=eventNextDate(ev),diff=dt.getTime()-now.getTime(),key=dt.toISOString().slice(0,10);if(diff>0&&diff<=24*60*60*1000&&ev.remindedFor!==key){if(notifyUser('Event tomorrow: '+ev.name,ev.description||'Your event is within 24 hours.')){ev.remindedFor=key;persist()}}}}}
+runReminderChecks();setInterval(runReminderChecks,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)runReminderChecks()});
+
+document.getElementById('homeDate').textContent=prettyDate(todayISO());
+checkDate();renderToday();renderHistory();renderRatings();renderReflection();persist();
+</script>
+<script>
+// Install the diary's offline PWA service worker.
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js', { scope: './' })
+      .then(registration => console.log('Dakshit Diary PWA ready:', registration.scope))
+      .catch(error => console.error('Diary offline setup failed:', error));
+  });
+}
+</script>
+</body>
+</html>
